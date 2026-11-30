@@ -7,8 +7,10 @@ body{
 }
 
 header,.hero{
+
     background-color: #FFB8CA;
     padding: 15px;
+
     
     
 }
@@ -293,9 +295,137 @@ h1,h2,h3{
 .block1 h2{
     color: #FFFFFF;
     font-size: 40px;
+    width: 277px;
+    height: 127px;
 }
 
 .block1 h1{
     color: #D41443;
     font-size: 58px;
+    width: 277px;
+    height: 127px;
+}
+
+.block1{
+    width:328px;
+}
+
+.block2,.block3{
+    width: 220px;
+}
+
+.block2 p{
+    min-width:200px;
+    height: 78px;
+    color: #FFFFFF;
+}
+
+.block4{
+    display: flex;
+    justify-content: right;
+    align-items:flex-start;
+    align-content: flex-start;
+
+    position: absolute;
+    left: 600px;
+    top: 308px;
+    
+
+}
+
+.girl{
+    position: absolute;
+    left: 350px;
+    top: 325px;
+}
+
+
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    width: 1280px;
+    height: 665px;
+    
+}
+
+.block2{
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.block3{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 1250px;
+}
+
+@media (min-width:320px) and (max-width:480px){
+
+
+
+    header{
+        width: 325px;
+        height: 823px;
+        
+    }
+
+    .block2{
+        display: flex;
+        gap:5px;
+    }
+
+    .block2 p{
+        font-size: 13px;
+    }
+
+    .hero{
+        width: 325px;
+        height: 502px;
+    }
+
+    main .drinks{
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .menu{
+        height: 100px;
+    }
+
+
+
+    .hero{
+        padding: 0;
+    }
+
+    .logo{
+        margin: 10px;
+    }
+
+    .block3,.block4 .girl{
+        display: none;
+    }
+
+    main{
+        padding-top: 120px;
+    }
+
+    .nav-list{
+        display: none;
+    }
+
+    .block4,.treat{
+        display: flex;
+
+    }
+}
+
+
+@media (min-width:768px) and (max-width:1024px){
+
 }
