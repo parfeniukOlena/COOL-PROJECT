@@ -11,126 +11,143 @@
 </head>
 
 <body>
-    <header>
-        <div>
-            <div class="menu">
-                <div class="logo">
-                    <img src="./images/logo 1.webp" alt="Logo">
+    <div class="big-container">
+        <header>
+            <div>
+                <div class="menu">
+                    <div class="logo">
+                        <img src="./images/logo 1.webp" alt="Logo">
+                    </div>
+                    <ul class="nav-list">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">How it’s made?</a></li>
+                        <li><a href="#">Our products</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                    <button class="burger" id="burger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    
+                    <nav class="menu" id="menu">
+                        <button class="close" id="close">×</button>
+                    
+                        <a href="#" class="buy-btn">Buy now →</a>
+                    
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About us</a></li>
+                            <li><a href="#">How it's made?</a></li>
+                            <li><a href="#">Our products</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </nav>
+                    <button id="openbtn">Buy now</button>
+                    
                 </div>
-                <ul class="nav-list">
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">About us</a></li>
-                    <li><a href="#">How it’s made?</a></li>
-                    <li><a href="#">Our products</a></li>
-                    <li><a href="#">Contact</a></li>
-                </ul>
-                <button class="burger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-                <button id="openbtn">Buy now</button>
-            </div>
 
-            <div id="modal" class="modal">
-                <button id="closebtn">X</button>
-                <div class="main-container">
-                    <h3>MADE WITH PASSION</h3>
-                    <h2>BUY NOW</h2>
-                    <p>Choose your treat. We’ll call to confirm.</p>
-                    <form>
-                        <div class="form">
-                            <div class="treats">
-                                <p>Choose your treat</p>
-                                <div class="images">
-                                    <input type="checkbox" name="treat" id="icecream" value="icecream">
-                                    <label for="icecream">
-                                        <img src="./images/icecream.webp" alt="Ice Cream" width="104px" height="104px" class="active">
-                                    </label>
-                                    <input type="checkbox" name="treat" id="icelatte" value="icelatte" class="active">
-                                    <label for="icelatte">
-                                        <img src="./images/ice-latte.webp" alt="Ice Coffee" width="104px" height="104px" class="active1">
-                                    </label>
-                                    <input type="checkbox" name="treat" id="frapuccino" value="frapuccino">
-                                    <label for="frapuccino">
-                                        <img src="./images/frapuccino.webp" alt="Frapuccino" width="104px" height="104px" class="active2">
-                                    </label>
+                <div id="modal" class="modal">
+                    <button id="closebtn">X</button>
+                    <div class="main-container">
+                        <h3>MADE WITH PASSION</h3>
+                        <h2>BUY NOW</h2>
+                        <p>Choose your treat. We’ll call to confirm.</p>
+                        <form>
+                            <div class="form">
+                                <div class="treats">
+                                    <p>Choose your treat</p>
+                                    <div class="images">
+                                        <input type="checkbox" name="treat" id="icecream" value="icecream">
+                                        <label for="icecream">
+                                            <img src="./images/icecream.webp" alt="Ice Cream" width="104px" height="104px" class="active">
+                                        </label>
+                                        <input type="checkbox" name="treat" id="icelatte" value="icelatte" class="active">
+                                        <label for="icelatte">
+                                            <img src="./images/ice-latte.webp" alt="Ice Coffee" width="104px" height="104px" class="active1">
+                                        </label>
+                                        <input type="checkbox" name="treat" id="frapuccino" value="frapuccino">
+                                        <label for="frapuccino">
+                                            <img src="./images/frapuccino.webp" alt="Frapuccino" width="104px" height="104px" class="active2">
+                                        </label>
+                                    </div>
+                                    <p>Ice cream · Quantity</p>
                                 </div>
-                                <p>Ice cream · Quantity</p>
-                            </div>
-                            <div class="fields">
-                                <label for="name">Name *</label>
-                                <input type="text" id="name" placeholder="Your name" required>
-                                <label for="phone">Phone *</label>
-                                <input type="tel" id="phone" placeholder="+1 (___) ___-____" required>
+                                <div class="fields">
+                                    <label for="name">Name *</label>
+                                    <input type="text" id="name" placeholder="Your name" required>
+                                    <label for="phone">Phone *</label>
+                                    <input type="tel" id="phone" placeholder="+1 (___) ___-____" required>
 
+                                </div>
+                                <label for="notes">Order notes (optional)</label>
+                                <textarea id="notes" placeholder="Flavors, pickup time or special requests" rows="2" cols="10" ></textarea>
+                                <button type="submit">Send order</button>
+                                No payment now. We’ll confirm your order by phone.
                             </div>
-                            <label for="notes">Order notes (optional)</label>
-                            <textarea id="notes" placeholder="Flavors, pickup time or special requests" rows="2" cols="10" ></textarea>
-                            <button type="submit">Send order</button>
-                            No payment now. We’ll confirm your order by phone.
-                        </div>
-                    </form>
+                        </form>
+                    </div>
                 </div>
+
+
+
             </div>
+            <section class="hero">
 
+                <div class="block1">
+                    <h2>ice cream made with</h2>
+                    <h1>passion</h1>
+                    <button>Products</button>
+                    <button>How it’s made?</button>
+                </div>
 
+                <div class="block2">
+                    <img src="./images/milk.webp" alt="Milk" width="188px" height="191px">
+                    <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et</p>
+                </div>
 
-        </div>
-        <section class="hero">
+                <div class="block3">
+                    <img src="./images/16.webp" alt="16 cafees" width="72px" height="77px">
+                    <img src="./images/23.webp" alt="23 food trucks" width="92px" height="76px">
+                </div>
 
-            <div class="block1">
-                <h2>ice cream made with</h2>
-                <h1>passion</h1>
-                <button>Products</button>
-                <button>How it’s made?</button>
-            </div>
+                
+                <div class="block4">
+                    <img src="./images/main icecream.webp" alt="Big Ice Cream" width="236px" height="557px" class="treat">
+                    <img src="./images/girl-11.webp" alt="Girl holding ice cream" width="293px" height="232px" class="girl">
+                </div>
+            </section>
+        </header>
+        <main>
+            <section class="main">
+                <h3>100% natural</h3>
+                <h2>products</h2>
+                <div class="drinks">
+                    <article class="article1">
+                        <img src="./images/icecream.webp" alt="Ice Cream">
+                        <h3>ice cream</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                            et</p>
+                    </article>
+                    <article class="article2">
+                        <img src="./images/ice-latte.webp" alt="Ice Latte">
+                        <h3>ice coffee</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                            et</p>
+                    </article>
+                    <article class="article3">
+                        <img src="./images/frapuccino.webp" alt="Frapuccino">
+                        <h3>milkshakes</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                            et</p>
+                    </article>
+                </div>
+            </section>
 
-            <div class="block2">
-                <img src="./images/milk.webp" alt="Milk" width="188px" height="191px">
-                <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
-                et</p>
-            </div>
-
-            <div class="block3">
-                <img src="./images/16.webp" alt="16 cafees" width="72px" height="77px">
-                <img src="./images/23.webp" alt="23 food trucks" width="92px" height="76px">
-            </div>
-
-            
-            <div class="block4">
-                <img src="./images/main icecream.webp" alt="Big Ice Cream" width="236px" height="557px" class="treat">
-                <img src="./images/girl-11.webp" alt="Girl holding ice cream" width="293px" height="232px" class="girl">
-            </div>
-        </section>
-    </header>
-    <main>
-        <section class="main">
-            <h3>100% natural</h3>
-            <h2>products</h2>
-            <div class="drinks">
-                <article class="article1">
-                    <img src="./images/icecream.webp" alt="Ice Cream">
-                    <h3>ice cream</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
-                        et</p>
-                </article>
-                <article class="article2">
-                    <img src="./images/ice-latte.webp" alt="Ice Latte">
-                    <h3>ice coffee</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
-                        et</p>
-                </article>
-                <article class="article3">
-                    <img src="./images/frapuccino.webp" alt="Frapuccino">
-                    <h3>milkshakes</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
-                        et</p>
-                </article>
-            </div>
-        </section>
-
-    </main>
+        </main>
+    </div>
     <script src="main.js"></script>
 </body>
 
