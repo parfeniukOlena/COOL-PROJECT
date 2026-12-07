@@ -366,6 +366,13 @@ h1,h2,h3{
     left: 1250px;
 }
 
+.only-mobile {
+  display: none;
+}
+
+.only-desktop {
+  display: inline-block;
+}
 
 
 @media (min-width:320px) and (max-width:480px){
@@ -556,7 +563,13 @@ h1,h2,h3{
 
 
 @media (min-width:768px) and (max-width:1024px){
+      .only-mobile {
+    display: block; /* или list-item */
+  }
 
+  .only-desktop {
+    display: none;
+  }
 }
 
 @media (max-width:1025px) {

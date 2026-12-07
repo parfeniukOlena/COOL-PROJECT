@@ -21,3 +21,12 @@ burger.addEventListener('click', () => {
 close.addEventListener('click', () => {
   menu.classList.remove('active');
 });
+
+const modalButtons = document.querySelectorAll('.js-open-modal');
+const modal = document.getElementById('myModal');
+
+modalButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    modal.classList.add('is-open'); // Открываем модальное окно
+  });
+});
