@@ -374,27 +374,25 @@ h1,h2,h3{
   display: inline-block;
 }
 
+.Burger{
+    display: none;
+    border: none;
+    background-color: transparent;
+}
 
-@media (min-width:320px) and (max-width:480px){
+
+@media (width:320px){
     .menu button{
         display: none;
     }
 
-    .burger {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    z-index: 1001;
+
+
+    .Burger{
+        
     }
 
-    .burger span {
-    width: 20px;
-    height: 2px;
-    background: #d41443;
-    }
+
 
     /* Бокове меню */
     .menu {
@@ -562,7 +560,7 @@ h1,h2,h3{
 }
 
 
-@media (min-width:768px) and (max-width:1024px){
+@media (width:768px){
       .only-mobile {
     display: block; /* или list-item */
   }
